@@ -1,0 +1,11 @@
+name: InjatasAnimeIntegration # the plugins name as it should appear in the plugin list /pl
+version: 1.0 # the plugin's version
+author: injata
+api-version: 1.21
+main: me.injata.anime.Main
+description: anilist integration
+website: https://www.injata.com
+commands:
+  anime:
+    description: uses the anime integration from anilist
+    usage: /<command> (name)

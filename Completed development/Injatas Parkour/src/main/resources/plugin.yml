@@ -1,0 +1,14 @@
+name: InjatasParkour # the plugins name as it should appear in the plugin list /pl
+version: 1.0 # the plugin's version
+author: injata
+api-version: 1.21
+main: me.injata.parkour.Main
+description: parkour plugin
+website: https://www.injata.com
+commands:
+  parkour:
+    description: gives the players best time on a parkour
+    usage: /<command> <parkour name>
+  trophy:
+    description: open trophy bag
+    usage: /<command>

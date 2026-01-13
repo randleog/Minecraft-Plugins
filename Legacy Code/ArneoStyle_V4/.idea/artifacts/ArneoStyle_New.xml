@@ -1,0 +1,10 @@
+<component name="ArtifactManager">
+  <artifact type="jar" name="ArneoStyle_New">
+    <output-path>$PROJECT_DIR$/out/artifacts/ArneoStyle_New</output-path>
+    <root id="archive" name="ArneoStyle_New.jar">
+      <element id="module-output" name="ArneoStyle_V4" />
+      <element id="file-copy" path="$PROJECT_DIR$/src/main/resources/config.yml" />
+      <element id="file-copy" path="$PROJECT_DIR$/src/main/resources/plugin.yml" />
+    </root>
+  </artifact>
+</component>

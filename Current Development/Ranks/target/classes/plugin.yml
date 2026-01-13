@@ -1,0 +1,35 @@
+name: Injatas_Ranks # the plugins name as it should appear in the plugin list /pl
+version: 1.0 # the plugin's version
+author: injata
+api-version: 1.21
+main: me.injata.ranks.Main
+description: handles rank systems
+website: https://www.injata.com
+commands:
+  rank:
+    description: user rank info
+    usage: /<command> (name)
+  hiderank:
+    description: hides rank
+    usage: /<command> (name)
+  hr:
+    description: hides rank
+    usage: /<command> (name)
+  fakeleave:
+    description: fake leave
+    usage: /<command> (name)
+  fakejoin:
+    description: fake leave
+    usage: /<command> (name)
+  anonymous:
+    description: fake leave
+    usage: /<command> (name)
+  a:
+    description: fake leave
+    usage: /<command> (name)
+  fakerank:
+    description: fake leave
+    usage: /<command> (name)
+  setrank:
+    description: fake leave
+    usage: /<command> (name)

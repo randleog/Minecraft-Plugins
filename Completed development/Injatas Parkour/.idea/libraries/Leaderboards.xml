@@ -1,0 +1,9 @@
+<component name="libraryTable">
+  <library name="Leaderboards">
+    <CLASSES>
+      <root url="jar://$PROJECT_DIR$/Leaderboards.jar!/" />
+    </CLASSES>
+    <JAVADOC />
+    <SOURCES />
+  </library>
+</component>

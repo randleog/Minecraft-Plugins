@@ -1,0 +1,32 @@
+Injatas Parkour:
+- once I have made the other plugins, i need to make references to their extensions in the code by importing them.
+- I also need to make this per world instead of assuming the world is world_old
+- I can also remove the recording stuff (if its still there) becuase I should instead reference the recording plugin. though double check if the version in the parkour is already better?
+
+
+- piñata (when hitting a sheep with the name piñata, it should drop custom items, as per user config)
+
+
+- reputation plugin (after completing any competetive or collective game involving other players, you can be given the option to give a thumbs up or thumbs down for each player you played with. you only get one rating of each player, so if you give a rating for the same player twice, you just overwrite what you did before.)_
+
+
+
+
+
+- Injatas plugins: interconnected requirements
+(all the stuff that relates to joining the plugins together, IE money)
+
+
+
+
+
+
+1. plugin about disconnected utilities.
+first new addition will be checking the domain someone logged in with.
+    private Map<UUID, String> hostNamesUUID = new HashMap<>();
+
+    @EventHandler(priority = EventPriority.LOW)
+    private void onLogin(PlayerLoginEvent event) {
+        hostNamesUUID.put(event.getPlayer().getUniqueId(), event.getHostname());
+    }
+

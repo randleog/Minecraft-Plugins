@@ -1,0 +1,140 @@
+name: ArneoCustom # the plugins name as it should appear in the plugin list /pl
+version: 1.0 # the plugin's version
+author: injata
+api-version: 1.21
+main: me.injata.arneo.Main
+description: features for the arneo style server
+website: https://www.injata.com
+commands:
+  givecustom:
+    description: gives a player a custom item
+    usage: /<command> <item> <name>
+  parkour:
+    description: gives the players best time on a parkour
+    usage: /<command> <parkour name>
+  cosmetics:
+    description: opens the cosmetics gui
+    usage: /<command>
+  bounty:
+    description: sets a bounty on a player
+    usage: /<command> <player> <amount>
+  chatgame:
+    description: starts a chat event where the winner earns money.
+    usage: /<command> <money> <question> <answer> or /<command> <money> <answer>
+  clan:
+    description: allows access to the clan
+    usage: /<command>
+  randomtp:
+    description: random teleportation
+    usage: /<command> <name>
+  player:
+    description: gives admins control over a player
+    usage: /<command> <name>
+  report:
+    description: report a player
+    usage: /<command> <name> <reason>
+  givexp:
+    description: give a player xp
+    usage: /<command> <player> <amount>
+  duel:
+    description: duel a player
+    usage: /<command> <player>
+  duels:
+    description: duel admin commands
+    usage: /<command> <subcommand>
+  customcontents:
+    description: admin content handling
+    usage: /<command> <subcommand>
+  playtime:
+    description: gives the cumulative time a player has been online
+    usage: /<command> <playername>
+  lobby:
+    description: sends player to spawn
+    usage: /<command>
+  hub:
+    description: sends player to spawn
+    usage: /<command>
+  savenpc:
+    description: save chat for dialogue
+    usage: /<command> <subcommand>
+  setrank:
+    description: set users rank
+    usage: /<command> <subcommand>
+  fakerank:
+      description: makes you have a fake rank
+      usage: /<command> <type>
+  hiderank:
+    description: toggles the visibillity of your rank in chat
+    usage: /<command>
+  hr:
+    description: toggles the visibillity of your rank in chat
+    usage: /<command>
+  rubiks:
+    description: solve a rubiks cube
+    usage: /<command> <subcommand>
+  trophy:
+    description: open trophy bag
+    usage: /<command>
+  rules:
+    description: information
+    usage: /<command>
+  skills:
+    description: information
+    usage: /<command>
+  levels:
+    description: information
+    usage: /<command>
+  badapple:
+    description: bad apple
+    usage: /<command> --<x> <y> <z>
+  fakejoin:
+    description: sends join message and unvanish
+    usage: /<command>
+  fakeleave:
+    description: sends leave message and vanish
+    usage: /<command>
+  marry:
+    description: opens the marriage gui
+    usage: /<command>
+  blockprotection:
+    descripton: allows only specific player/s to interact with a block
+    usage: /<command> (playername)/delete
+  blockcommand:
+    descripton: allows only specific player/s to interact with a block
+    usage: /<command> (playername)/delete
+  anonymous:
+    description: makes your identity in chat hidden
+    usage: /<command>
+  a:
+    description: makes your identity in chat hidden
+    usage: /<command>
+  lootchest:
+    description: opens a loot chest of a set tier
+    usage: /<command> player tier
+  blockparticle:
+    description: every x ticks makes a particle appear over a block
+    usage: /<command> color etc idk
+  sit:
+    description: player sits where specified
+    usage: /<command> <player> <player/location>
+  lay:
+    description: player lays where specified
+    usage: /<command> <player> <player/location>
+  copysmaller:
+    description: copies clipboard to specified dimensions
+    usage: /<command> sizex sizey sizez (>1 is larger)
+  blacksmith:
+      description: blacksmith commands
+      usage: /<command> addtrade/removetrade
+  recording:
+      description: record a sequence of movement with your character
+      usage: /<command> save (recording name)
+  information:
+    description: loads a specified information gui
+    usage: /<command> (name)
+  playvideo:
+    description: plays a video at a specified position using blocks
+    usage: /<command> (name)
+  displayimage:
+    description: plays an image
+    usage: /<command> (name)

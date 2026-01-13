@@ -1,0 +1,11 @@
+name: Injatas_Recording # the plugins name as it should appear in the plugin list /pl
+version: 1.0 # the plugin's version
+author: injata
+api-version: 1.21
+main: me.injata.recording.Main
+description: handles the recording playback and saving
+website: https://www.injata.com
+commands:
+  recording:
+    description: record / playback recordings
+    usage: /<command> (name)

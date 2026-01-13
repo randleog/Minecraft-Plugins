@@ -1,0 +1,8 @@
+<component name="ArtifactManager">
+  <artifact type="jar" build-on-make="true" name="Domain_Lobby_Selection:jar">
+    <output-path>$PROJECT_DIR$/target/Domain_Lobby_Selection_jar</output-path>
+    <root id="archive" name="$PROJECT_DIR$/target/Domain_Lobby_Selection_jar/Domain_Lobby_Selection.jar">
+      <element id="module-output" name="Domain_Lobby_Selection" />
+    </root>
+  </artifact>
+</component>

@@ -1,0 +1,36 @@
+using packets for particles when leveling up
+
+using real particles when using cosmetics.
+
+some cosmetics will need to be only available in the lobby (eg pets)
+
+make the breakable windows reset afte 10 seconds, not 3
+
+
+
+
+the user types:
+/PrivateMessageHistory 11_12_2025 (optional specific user name) (optional page number)
+
+=-=-=-=-=-=-=-=-=-= Private DM Log History -=-=-=-=-=-=-=-=-=-=-=-
+
+-------- for 11.12.2025 
+---------from 00:00:00 until 23:59:59 (page 1)
+
+12/12 12:01:39 AM [Info] Keryn: /r Oh okay. I don't know then ;-;
+12/12 12:01:48 AM [Info] Injata: /msg Keryn i mean, we could do that
+12/12 12:01:53 AM [Info] Injata: /msg Keryn but i worry that
+12/12 12:02:01 AM [Info] Injata: /msg Keryn it might ban the server itself
+12/12 12:02:04 AM [Info] Keryn: /r Yeah
+12/12 12:02:06 AM [Info] Injata: /msg Keryn for the contents of the bot message
+12/12 12:02:14 AM [Info] Keryn: /r Maybe a text file? I don't know if I can access that too
+12/12 12:02:27 AM [Info] Injata: /msg Keryn hmm
+12/12 12:02:31 AM [Info] Injata: /msg Keryn i have an idea
+12/12 12:02:35 AM [Info] Injata: /msg Keryn ill write on discord
+12/12 12:02:38 AM [Info] Keryn: /r Oki
+
+
+
+===================================================================================================
+
+

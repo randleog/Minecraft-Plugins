@@ -1,0 +1,17 @@
+name: Domain_Lobby_Selection # the plugins name as it should appear in the plugin list /pl
+version: 1.0 # the plugin's version
+author: injata
+api-version: 1.20
+main: me.injata.arneo.Main
+description: handles domain login actions
+website: https://www.injata.com
+commands:
+  checkuserdomain:
+    description: checks the domain of a user login
+    usage: /<command> (name)
+  domainwarp:
+    description: (requires essentials) handles the teleport locations based on login domain
+    usage: /<command> (add/remove/list)
+  domainteleport:
+    description: (no dependencies needed) handles the warp locations based on login domain
+    usage: /<command> (add/remove/list)

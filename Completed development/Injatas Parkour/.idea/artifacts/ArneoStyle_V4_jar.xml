@@ -1,0 +1,8 @@
+<component name="ArtifactManager">
+  <artifact type="jar" build-on-make="true" name="ArneoStyle_V4:jar">
+    <output-path>$PROJECT_DIR$/target/InjataParkour</output-path>
+    <root id="archive" name="Injatas Parkour.jar">
+      <element id="module-output" name="InjatasParkour" />
+    </root>
+  </artifact>
+</component>

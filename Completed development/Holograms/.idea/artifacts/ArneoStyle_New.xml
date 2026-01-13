@@ -1,0 +1,10 @@
+<component name="ArtifactManager">
+  <artifact type="jar" name="ArneoStyle_New">
+    <output-path>$PROJECT_DIR$/out/artifacts/Hologram</output-path>
+    <root id="archive" name="$PROJECT_DIR$/out/artifacts/ArneoStyle_New/Injatas_holograms.jar">
+      <element id="file-copy" path="$PROJECT_DIR$/src/main/resources/config.yml" />
+      <element id="file-copy" path="$PROJECT_DIR$/src/main/resources/plugin.yml" />
+      <element id="module-output" name="Injatas_Holograms" />
+    </root>
+  </artifact>
+</component>

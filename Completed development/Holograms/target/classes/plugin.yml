@@ -1,0 +1,11 @@
+name: Injatas_Holograms # the plugins name as it should appear in the plugin list /pl
+version: 1.0 # the plugin's version
+author: injata
+api-version: 1.21
+main: me.injata.holograms.Main
+description: handles domain login actions
+website: https://www.injata.com
+commands:
+  hologram:
+    description: checks the domain of a user login
+    usage: /<command> (name)
